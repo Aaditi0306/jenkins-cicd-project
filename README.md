@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CI/CD Assignment
 
 ## Description
@@ -15,3 +16,7 @@ This project is a minimal HTML website created to demonstrate a Jenkins CI/CD pi
 1. Clone the repository:
    ```bash
    git clone https://github.com/aaditi0306/ci-cd-demo.git
+=======
+# jenkins-cicd-project
+ccd5
+>>>>>>> 5f2e91a43d96fd1d5547ac022c3967a4ba4cb957
